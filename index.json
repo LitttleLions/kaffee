@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T07:00:00+01:00",
+  "updatedAt": "2026-11-30T07:00:00+01:00",
   "issues": [
+    {
+      "id": "2026-11-30",
+      "revision": 1,
+      "publishedAt": "2026-11-30T07:00:00+01:00",
+      "title": "Kaffee mit Nola",
+      "summary": "Claude Sonnet 4.5 geht heute in Rente, ein Google-Kurs zu Agenten mit Gemini 4 Neon, und ein Praxis-Tipp, Modelle gezielt zu wählen.",
+      "contentURL": "https://litttlelions.github.io/kaffee/ausgaben/2026-11-30-r1.json"
+    },
     {
       "id": "2026-11-23",
       "revision": 1,
