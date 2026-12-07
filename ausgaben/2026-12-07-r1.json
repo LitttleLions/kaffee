@@ -1,1 +1,57 @@
-PLACEHOLDER_JSON
+{
+  "schemaVersion": 1,
+  "id": "2026-12-07",
+  "publishedAt": "2026-12-07T07:00:00+01:00",
+  "title": "Kaffee mit Nola",
+  "summary": "OpenAI und Anthropic finden Schwächen in Internet-Verschlüsselung, YouTube schließt vollständig KI-generierte Musik von Abo-Auszahlungen aus, und Google Duplex ruft jetzt über Gemini an.",
+  "articles": [
+    {
+      "id": "openai-anthropic-krypto",
+      "title": "OpenAI und Anthropic finden Schwächen in Internet-Verschlüsselung",
+      "summary": "In einer gemeinsamen Erklärung vom 5. Dezember berichten beide Labore, dass ihre noch nicht veröffentlichten Modelle mathematische Schwächen in Teilen der Internet-Kryptografie entdeckt haben. Keine unmittelbare Gefahr für die Öffentlichkeit, aber beschleunigte Umstellung auf Post-Quanten-Standards.",
+      "paragraphs": [
+        "Forscher bei OpenAI und Anthropic haben unabhängig voneinander beim Testen unveröffentlichter Modelle Schwächen in der zugrunde liegenden Mathematik einiger Verschlüsselungsverfahren gefunden, die das Internet schützen. Die Schwächen existierten schon immer, betreffen nicht die NIST-Post-Quanten-Standards und stellen keine akute Bedrohung dar. Beide Unternehmen haben die Funde der US-Regierung gemeldet und bringen die Migration ihrer eigenen Systeme von mehreren Jahren auf die erste Hälfte 2027 vor (kritische Systeme noch früher). Sie schränken den Zugang zu den Erkenntnissen ein und verstärken Sicherheitsmaßnahmen um die stärksten Modelle.",
+        "Für dich: Im Alltag mit Langdock, Claude oder Gemini ändert sich an den Text-, Ausschreibungs- oder Folien-Funktionen nichts. Die Meldung unterstreicht aber, warum bei sensiblen Unternehmensdaten die Wahl vertrauenswürdiger Anbieter und klarer Datenrichtlinien wichtig bleibt. Für Schulungen oder Anforderungen, die Sicherheitsaspekte berühren: Halte die Formulierungen prüfbar und ergänze keine technischen Details, die nicht in deinen Unterlagen stehen. Die Originalquelle ist die gemeinsame Erklärung auf der OpenAI-Seite.",
+        "Kennen. Offizielle Meldung vom Wochenende. Relevant für das Bewusstsein bei der Nutzung von KI-Tools im Unternehmen, kein unmittelbarer Praxiswechsel."
+      ],
+      "sources": [
+        {
+          "title": "OpenAI: Joint statement on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        }
+      ]
+    },
+    {
+      "id": "youtube-ki-musik",
+      "title": "YouTube schließt vollständig KI-generierte Musik von Abo-Auszahlungen aus",
+      "summary": "YouTube rollt seit dem 4. Dezember aus, dass Tracks, die vollständig von KI erzeugt wurden, keinen Anteil mehr an den Abo-Einnahmen von YouTube Music und Premium bekommen. Zusätzlich gibt es ein Tool, mit dem Künstler KI-Stimmen-Imitate erkennen und entfernen lassen können.",
+      "paragraphs": [
+        "YouTube unterscheidet zwischen vollständig KI-generierten Tracks (z. B. aus einem Text-Prompt-Generator) und solchen mit menschlichen Anteilen. Nur die rein KI-gemachten fallen aus der Abo-Verteilung; Werbeeinnahmen bleiben möglich, und die Tracks werden nicht gelöscht. Parallel kommt ein Erkennungstool für synthetische Stimmen, und Empfehlungen sollen menschliche Musik bevorzugen. Die Ankündigung steht im YouTube-Blog und wurde unter anderem von TechCrunch und Billboard berichtet.",
+        "Für dich: Wenn du in Schulungen oder Präsentationen Audio-Beispiele, Illustrationen oder generierte Inhalte einsetzt, lohnt sich die Kennzeichnung: Was ist menschlich, was KI-unterstützt, was rein generiert? Das macht die Prüfung leichter und passt zu dem, was Plattformen gerade tun. Für Texte und Anforderungen gilt dasselbe Prinzip: Klare Herkunft der Quellen und prüfbare Aussagen halten die Kontrolle bei dir. Kein Verbot, sondern eine Unterscheidung.",
+        "Kennen. Aktuelle Plattform-Regel. Nützlich als Beispiel, wie Unternehmen zwischen menschlicher und KI-Arbeit unterscheiden – übertragbar auf Transparenz in eigenen Materialien."
+      ],
+      "sources": [
+        {
+          "title": "TechCrunch: YouTube cutting fully AI tracks from subscription payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "id": "google-duplex-gemini",
+      "title": "Google Duplex ruft jetzt über Gemini an – Agenten für praktische Aufgaben",
+      "summary": "Google hat beschrieben, wie das alte Duplex-System (seit 2018) jetzt in Tasks in der Gemini-App steckt und aus freiem Text Telefonate mit Unternehmen führt, z. B. Termine oder Verfügbarkeiten.",
+      "paragraphs": [
+        "In einem Blog-Beitrag von Google Research (November) und aktuellen Erwähnungen auf X wird gezeigt, dass Gemini Tasks Duplex nutzt, um aus einer freien Anweisung Anrufe zu machen: Das System stellt sich als automatisiert vor, Unternehmen können ablehnen, und es passt sich an (z. B. anderen Slot bei Terminverschiebung). Es läuft auf Gemini-4-Modellen und ist ein Beispiel dafür, wie Agenten von engen Aufgaben zu offeneren, praktischen Aufträgen werden. Verfügbarkeit und Erfolg hängen von Region und Einstellung ab.",
+        "Für dich: Ein Fundstück, wie KI praktische Schritte übernehmen kann, ohne dass du Entwicklerin sein musst. Übertrage das auf Ausschreibungen oder Schulungen: Gib dem Modell in Langdock eine klare, begrenzte Aufgabe („Zieh aus diesem Anforderungsabschnitt die drei offenen Punkte und formuliere je eine prüfbare Frage für die Schulung“). Du behältst die Prüfung und die Entscheidung. So bleibt es übersichtlich und nützlich, ähnlich wie ein Agent, der nur das tut, was du freigibst.",
+        "Fundstück. Praxisbeispiel der letzten Wochen (Blog von November, aktuell geteilt). Zeigt die Richtung von Agenten – anwendbar als Denkmuster für strukturierte Text- und Schulungsaufgaben."
+      ],
+      "sources": [
+        {
+          "title": "Google Research: How Google Duplex evolved to also call businesses for you in Gemini",
+          "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/"
+        }
+      ]
+    }
+  ]
+}
