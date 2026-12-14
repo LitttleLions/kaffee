@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-14",
+  "publishedAt": "2026-12-14T07:00:00+01:00",
+  "title": "Kaffee mit Nola",
+  "summary": "GPT-6.3 Astra mit Persistent-Modus, Anthropic-Umfrage zu Sicherheit und Abhängigkeit, und der Gemini-Agent nutzt auch andere Modelle.",
+  "articles": [
+    {
+      "id": "gpt-63-astra",
+      "title": "GPT-6.3 Astra: Länger an einer Aufgabe und bessere Zusammenarbeit",
+      "summary": "OpenAI hat am 11. Dezember GPT-6.3 Astra vorgestellt. Das Modell arbeitet in einem neuen Persistent-Modus länger an einer Aufgabe, versteht Audio und Video direkt und ist für professionelle Arbeit stärker.",
+      "paragraphs": [
+        "GPT-6.3 Astra rollt seit dem 11. Dezember in ChatGPT und Codex für Plus-, Pro-, Business-, Edu- und Enterprise-Nutzer aus und ist in der API als gpt-6.3-astra verfügbar. Der Persistent-Modus lässt das Modell bis zu 24 Stunden an einer einzelnen Aufgabe arbeiten. Es verarbeitet Audio und Video nativ, ohne erst Transkripte oder Einzelbilder zu brauchen. Für bezahlte Pläne gibt es dreimal mehr Nutzung als bei GPT-6.2 Astra bei gleichem Preis.",
+        "Für dich: Für längere Ausschreibungen, Anforderungen oder Schulungsfolien kannst du den Persistent-Modus nutzen, falls er in deinem Tool schon verfügbar ist. Das Modell kann die Struktur ausarbeiten, prüfen und verfeinern, ohne dass du ständig nachsteuern musst. In Langdock oder ChatGPT prüfe, ob GPT-6.3 Astra schon auswählbar ist. Praxisvorschlag: Gib eine Anforderung und sage: „Arbeite die Kernpunkte in prüfbare Folien-Stichpunkte aus. Maximal sieben Wörter pro Punkt. Prüfe selbst, ob alles im Original steht, und verbessere einmal.“",
+        "Kennen. Offizielle Meldung vom 11. Dezember. Relevant für Texte, Folien und strukturierte Aufgaben im Unternehmen."
+      ],
+      "sources": [
+        {
+          "title": "OpenAI: Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-umfrage",
+      "title": "Anthropic-Umfrage: Sicherheit vor Zugang und Sorgen um Abhängigkeit",
+      "summary": "Das Anthropic Institute hat Interviews mit 490.074 Claude-Nutzern ausgewertet. 32 Prozent wollten sicherere KI-Entwicklung. Viele äußerten Sorgen, zu sehr auf KI zu setzen und das eigene Denken zu verlieren.",
+      "paragraphs": [
+        "Am 10. Dezember veröffentlichte das Anthropic Institute die Analyse „What half a million people want from AI“. In 180 Ländern gaben die Teilnehmenden an, was Anthropic ändern soll: 32 Prozent nannten sicherere Entwicklung, 27 Prozent besseren Zugang. In reicheren Ländern stand Sicherheit höher, in ärmeren der Preis. Viele sprachen unaufgefordert von Überabhängigkeit und der Sorge, selbst weniger zu denken. Die Transkripte von 187.098 Interviews sind öffentlich.",
+        "Für dich: Für Schulungen und Anforderungen ist das ein nützlicher Impuls. Baue in Trainings eine kurze Stelle ein, in der die Teilnehmenden erst selbst denken und dann KI nutzen. Bei Texten und Folien: Markiere klar, was KI-unterstützt ist und was aus deinen Unterlagen kommt. Das hält die Kontrolle bei dir und macht die Ergebnisse leichter prüfbar. Die Originalquelle liegt beim Anthropic Institute.",
+        "Kennen. Offizielle Auswertung vom 10. Dezember. Relevant für verantwortungsvolle Nutzung in Schulungen und Textarbeit."
+      ],
+      "sources": [
+        {
+          "title": "Anthropic Institute: What half a million people want from AI",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-agent",
+      "title": "Gemini-Agent wird global und nutzt auch andere Modelle",
+      "summary": "Google rollt den Gemini-Agenten für Unternehmen weltweit aus. Admins können Claude-Modelle einschalten, OpenAI-Modelle kommen in Preview. Spezialisierte „Minis“ helfen bei wiederkehrenden Aufgaben.",
+      "paragraphs": [
+        "Seit dem 9. Dezember expandiert Google den Gemini-Agenten global auf Web und Mobil. Er sitzt in Workspace-Apps und kann mehrstufige Aufgaben ausführen. Administratoren können Claude Opus 5.5 und Sonnet 5.5 aktivieren; OpenAI-Modelle folgen in Preview. Das System wählt das passende Modell automatisch oder manuell. Zusätzlich gibt es „Minis“, spezialisierte Kollegen-Agenten für wiederkehrende Aufgaben wie Onboarding oder Berichte.",
+        "Für dich: Ein praktisches Beispiel dafür, wie Agenten bei Anforderungen und Präsentationen helfen können. Du gibst ein Ziel vor („Zieh aus diesen Unterlagen die Kernpunkte und schlage eine Folienstruktur vor“), das System erledigt die Zwischenschritte. In Google-Workspace oder ähnlichen Tools lohnt sich ein Blick, ob der Agent schon verfügbar ist. Auch in Langdock kannst du ähnliche klare, begrenzte Aufgaben stellen. Beobachten, wie sich Multi-Modell-Agenten im Alltag anfühlen.",
+        "Beobachten. Aktuelle Ausrollung seit dem 9. Dezember. Zeigt die Richtung von Agenten für praktische Arbeitsaufgaben."
+      ],
+      "sources": [
+        {
+          "title": "Google: Bringing the Gemini agent to businesses everywhere",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        }
+      ]
+    }
+  ]
+}
