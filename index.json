@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T07:00:00+01:00",
+  "updatedAt": "2026-12-14T07:00:00+01:00",
   "issues": [
+    {
+      "id": "2026-12-14",
+      "revision": 1,
+      "publishedAt": "2026-12-14T07:00:00+01:00",
+      "title": "Kaffee mit Nola",
+      "summary": "GPT-6.3 Astra mit Persistent-Modus, Anthropic-Umfrage zu Sicherheit und Abhängigkeit, und der Gemini-Agent nutzt auch andere Modelle.",
+      "contentURL": "https://litttlelions.github.io/kaffee/ausgaben/2026-12-14-r1.json"
+    },
     {
       "id": "2026-12-07",
       "revision": 1,
