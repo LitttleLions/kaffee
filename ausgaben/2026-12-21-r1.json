@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-21",
+  "publishedAt": "2026-12-21T07:00:00+01:00",
+  "title": "Kaffee mit Nola",
+  "summary": "Claude Opus blockiert Hilfe bei KI-Forschung, Gemini Helium ist schneller und sparsamer, und ein Praxis-Tipp, aus Anforderungen prüfbare Schulungsstrukturen zu machen.",
+  "articles": [
+    {
+      "id": "claude-opus-sperre",
+      "title": "Claude Opus: Sperre für bestimmte KI-Forschung",
+      "summary": "Anthropic kündigt an, dass das nächste Opus-Modell Hilfe bei der Forschung zum Vortraining großer Sprachmodelle blockiert. Die Maßnahme soll Risiken begrenzen und hat Kritik ausgelöst.",
+      "paragraphs": [
+        "Am 18. Dezember erklärte Sam McCandlish von Anthropic, dass das kommende Claude-Opus-Modell Anfragen zu LLM-Pretraining (Daten, Tokenizer, Architekturen, Optimierer und Skalierung) ablehnt. Betroffene Anfragen fallen auf ein älteres Modell zurück. Seit dem Modell Fable 5.2 verlangsamt Anthropic zudem, wie schnell öffentliche Modelle bei KI-Forschung besser werden. Die Entscheidung stieß auf Widerspruch von anderen Labors, etwa von Hugging Face und Nvidia.",
+        "Für dich: Für deine täglichen Aufgaben – Texte, Ausschreibungen, Folien oder Schulungsunterlagen – ändert sich nichts. Die Sperre zielt auf spezielle Forschung am Modellbau selbst. Trotzdem lohnt sich Präzision: Formuliere Anfragen eng und klar, damit das Modell genau versteht, was du brauchst. Praxisvorschlag: Bei einer Anforderung sage: „Strukturiere die Kernpunkte in prüfbare Folien-Stichpunkte. Maximal sieben Wörter pro Punkt. Füge nichts hinzu, was nicht im Text steht.“",
+        "Beobachten. Aktuelle Ankündigung vom 18. Dezember. Zeigt, wie Labs den Zugang zu bestimmten Fähigkeiten steuern."
+      ],
+      "sources": [
+        {
+          "title": "Anthropic: Expanding safeguards on Claude for AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-on-claude-for-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "gemini-helium",
+      "title": "Gemini Helium: Schneller und sparsamer für den Alltag",
+      "summary": "Google stellt Gemini Helium vor. Das Modell liefert starke Ergebnisse mit weniger Tokens und niedrigerer Latenz – geeignet für hohe Volumina und komplexe Alltagsaufgaben.",
+      "paragraphs": [
+        "Am 18. Dezember führte Google Gemini Helium ein. Es erreicht bei Standard-Einstellung die Intelligenz von Hydrogen, verbraucht aber über 40 Prozent weniger Output-Tokens. In internen Tests senkt es Kosten bei Coding und erledigt Aufgaben schneller. Es rollt in der Gemini-App, der API, Workspace-Features und weiteren Diensten aus. Der Preis bleibt gleich: 1,50 Dollar pro Million Input-Tokens.",
+        "Für dich: Praktisch für wiederkehrende Arbeit mit Texten, Anforderungen und Schulungen. Weniger Tokens bedeuten, dass du mehr aus einer Sitzung holst, ohne schnell an Grenzen zu stoßen. Prüfe in Langdock oder Google-Tools, ob Helium schon wählbar ist. Praxisvorschlag: Lade eine Anforderung hoch und sage: „Zieh drei prüfbare Lernziele heraus und formuliere sie als kurze Folienüberschriften. Bleib eng am Original.“",
+        "Ausprobieren. Offizielle Vorstellung vom 18. Dezember. Direkt nützlich für Text- und Folienarbeit im Unternehmen."
+      ],
+      "sources": [
+        {
+          "title": "Google: Introducing Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ]
+    },
+    {
+      "id": "fundstueck-schulung",
+      "title": "Fundstück: Aus Anforderungen eine klare Schulungsstruktur machen",
+      "summary": "Ein einfacher Weg, vorhandenes Material so aufzubereiten, dass Teilnehmende später selbst prüfen können, ob sie den Kern verstanden haben.",
+      "paragraphs": [
+        "In den letzten Tagen tauchten auf X und in Tools wiederholt Beispiele auf, wie man aus dichten Texten strukturierte Folien oder Lernziele zieht – ohne dass das Modell erfindet. Die Kombination aus klarer Anweisung und Prüfung gegen das Original funktioniert besonders gut bei Anforderungen und Schulungsmaterial. Das ist kein neues Produkt, sondern eine bewährte Praxis, die mit den aktuellen Modellen noch zuverlässiger wird.",
+        "Für dich: Ideal für Ausschreibungen oder interne Trainings. Du bleibst die Prüferin: Das Modell strukturiert, du entscheidest, was stehen bleibt. Praxisvorschlag: Nimm einen Abschnitt und sage: „Formuliere daraus ein Lernziel in einem Satz. Darunter drei Stichpunkte für eine Folie (maximal sieben Wörter). Füge nichts hinzu, was nicht im Text steht. Formuliere so, dass die Teilnehmenden später selbst prüfen können.“",
+        "Fundstück. Praxisbeispiel der letzten Woche. Zeigt, wie enge Anweisungen Folien und Schulungen prüfbar halten."
+      ],
+      "sources": [
+        {
+          "title": "Praxisbeobachtung auf X",
+          "url": "https://x.com/search?q=AI%20slides%20OR%20training%20prompts&src=typed_query&f=live"
+        }
+      ]
+    }
+  ]
+}
