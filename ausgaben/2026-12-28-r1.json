@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-28",
+  "publishedAt": "2026-12-28T07:00:00+01:00",
+  "title": "Kaffee mit Nola",
+  "summary": "Gemini bekommt Schutzmaßnahmen gegen Krypto-Analyse, China legt den Entwurf für ein umfassendes KI-Gesetz vor, und ein Praxis-Tipp, aus Anforderungen prüfbare Folienpunkte zu ziehen.",
+  "articles": [
+    {
+      "id": "gemini-krypto-schutz",
+      "title": "Gemini: Neue Schutzmaßnahmen gegen Krypto-Analyse",
+      "summary": "Google DeepMind rollt Schutzmechanismen für die neuesten Gemini-Modelle aus. Sie sollen verhindern, dass die Modelle beim Knacken weit verbreiteter Verschlüsselung helfen.",
+      "paragraphs": [
+        "Am 27. Dezember kündigte Google DeepMind an, für die Modelle Gemini Carbon und Neon spezielle Schutzmaßnahmen einzuführen. Diese sollen Anfragen blockieren, die darauf abzielen, weit verbreitete kryptografische Verfahren zu brechen oder deren mathematische Grundlagen zu schwächen. Parallel wird die Nutzungsrichtlinie klarer formuliert. Defensive Sicherheitsarbeit, Bildung und der Umstieg auf post-quantenresistente Verfahren bleiben erlaubt. Die Entscheidung folgt Gesprächen mit Verteidigern und der US-Regierung.",
+        "Für dich: In deiner täglichen Arbeit mit Texten, Ausschreibungen oder Schulungen merkst du davon nichts. Die Sperre trifft nur sehr spezifische Anfragen zur Kryptografie-Forschung. Wichtig bleibt aber der bewusste Umgang mit sensiblen Inhalten: Lade keine vertraulichen Unternehmensdaten oder Passwörter in öffentliche Tools hoch. Praxisvorschlag: Bei einer Anforderung sage klar: „Fasse die Kernanforderungen in drei prüfbare Punkte für eine Folie zusammen. Maximal sieben Wörter pro Punkt. Nimm nur, was im Text steht.“",
+        "Beobachten. Aktuelle Maßnahme vom 27. Dezember. Zeigt, wie Labs den Missbrauch ihrer Modelle begrenzen."
+      ],
+      "sources": [
+        {
+          "title": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "china-ki-gesetz",
+      "title": "China: Entwurf für umfassendes KI-Gesetz in erster Lesung",
+      "summary": "Der Entwurf eines umfassenden KI-Gesetzes wurde dem Ständigen Ausschuss des Nationalen Volkskongresses zur ersten Prüfung vorgelegt. Er setzt auf gestufte Regulierung und Haftung bei Sicherheitsverstößen.",
+      "paragraphs": [
+        "Am 28. Dezember reichte der Staatsrat den Entwurf eines Gesetzes zur Künstlichen Intelligenz beim Ständigen Ausschuss des Nationalen Volkskongresses ein. Der Entwurf umfasst 81 Artikel in sechs Kapiteln. Er sieht ein gestuftes und klassifiziertes Aufsichtssystem vor, Regelungen für „Schlüssel-KI“, ethische Leitlinien und rechtliche Haftung, wenn Sicherheitsverpflichtungen nicht erfüllt werden. International setzt er auf faire globale Regeln. Es handelt sich um die erste Lesung; ein Inkrafttreten dauert üblicherweise länger.",
+        "Für dich: Noch kein unmittelbarer Handlungsbedarf für deine Texte oder Folien. Der Entwurf zeigt aber, dass große Wirtschaftsräume eigene Regeln für KI entwickeln. In Ausschreibungen oder Schulungen kann es sinnvoll sein, kurz zu vermerken, welche Modelle oder Tools eingesetzt werden und wie mit Daten umgegangen wird. Praxisvorschlag: Bei einer Präsentation sage: „Füge einen kurzen Hinweis ein: ‚Erstellt mit Unterstützung eines KI-Tools. Kernaussagen geprüft gegen die Originalanforderung.‘“",
+        "Kennen. Aktueller Gesetzgebungsprozess vom 28. Dezember. Relevant für den weiteren regulatorischen Rahmen."
+      ],
+      "sources": [
+        {
+          "title": "Reuters: China submits draft AI bill to top legislature for first review",
+          "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+        }
+      ]
+    },
+    {
+      "id": "fundstueck-folien",
+      "title": "Fundstück: Aus einer Anforderung eine klare Folienstruktur ableiten",
+      "summary": "Ein einfacher Weg, dichte Anforderungstexte so aufzubereiten, dass die Folie später selbst prüfbar bleibt und nichts hinzuerfunden wird.",
+      "paragraphs": [
+        "In den letzten Tagen tauchten auf X und in Tools wiederholt Beispiele auf, wie man aus langen Anforderungstexten oder Ausschreibungen klare, kurze Folienpunkte zieht. Entscheidend ist die enge Anweisung: Das Modell soll nur strukturieren, was schon da ist. Das funktioniert besonders gut, wenn du danach selbst gegen das Original prüfst. Kein neues Produkt, sondern eine Praxis, die mit den aktuellen Modellen zuverlässiger wird.",
+        "Für dich: Direkt nutzbar für Ausschreibungen oder interne Schulungen. Du bleibst die Prüferin. Das Modell liefert die Struktur, du entscheidest, was stehen bleibt. Praxisvorschlag: Nimm einen Abschnitt und sage: „Formuliere daraus drei prüfbare Stichpunkte für eine Folie (maximal sieben Wörter pro Punkt). Füge nichts hinzu, was nicht im Text steht. Formuliere so, dass die Teilnehmenden später selbst prüfen können, ob sie den Kern verstanden haben.“",
+        "Fundstück. Praxisbeispiel der letzten Woche. Zeigt, wie enge Anweisungen Folien und Schulungen prüfbar halten."
+      ],
+      "sources": [
+        {
+          "title": "Praxisbeobachtung auf X",
+          "url": "https://x.com/search?q=AI%20requirements%20OR%20slides%20prompts&src=typed_query&f=live"
+        }
+      ]
+    }
+  ]
+}

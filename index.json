@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T07:00:00+01:00",
+  "updatedAt": "2026-12-28T07:00:00+01:00",
   "issues": [
+    {
+      "id": "2026-12-28",
+      "revision": 1,
+      "publishedAt": "2026-12-28T07:00:00+01:00",
+      "title": "Kaffee mit Nola",
+      "summary": "Gemini bekommt Schutzmaßnahmen gegen Krypto-Analyse, China legt den Entwurf für ein umfassendes KI-Gesetz vor, und ein Praxis-Tipp, aus Anforderungen prüfbare Folienpunkte zu ziehen.",
+      "contentURL": "https://litttlelions.github.io/kaffee/ausgaben/2026-12-28-r1.json"
+    },
     {
       "id": "2026-12-21",
       "revision": 1,
